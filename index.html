@@ -1,49 +1,50 @@
-
-<!DOCTYPE html>
+<!doctype html>
 <html lang="pt-BR">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Meu Portfólio</title>
-    <link rel="stylesheet" href="style.css">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
-
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Portfólio de Wanderson Campos Soares, graduando em Engenharia da Computação pela UFMA, com projetos de software, inteligência artificial e sistemas distribuídos.">
+  <title>Wanderson Campos Soares | Portfólio</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
 </head>
-<body class="pagina-inicial">
-    
-    <img src="imagens/perfil.jpg"
-     alt="Foto de perfil de Wanderson"
-     class="foto-perfil">
-
-    <h1>Wanderson Campos Soares</h1>
-    <p>Desenvolvedor Front-end no Programa Trilhas</p>
-
-<nav>
-    <a href="sobre.html">Sobre mim</a>
-    <a href="projetos.html">Veja meus projetos</a>
-    <a href="https://drive.google.com/drive/folders/1-jO_p8kAjBrhwzfWqB0lQCyQIT3-XR3G?usp=sharing"
-   target="_blank"
-   rel="noopener noreferrer">
-    Veja meus certificados
-</a>
-
-</nav>
-
-<footer class="redes-sociais">
-    <a href="https://github.com/wander3251"
-       target="_blank"
-       rel="noopener noreferrer"
-       aria-label="Meu GitHub">
-        <i class="fa-brands fa-github" aria-hidden="true"></i>
-    </a>
-
-    <a href="https://www.linkedin.com/in/wandersoncampossoares/"
-       target="_blank"
-       rel="noopener noreferrer"
-       aria-label="Meu LinkedIn">
-        <i class="fa-brands fa-linkedin" aria-hidden="true"></i>
-    </a>
-</footer>
-
+<body>
+  <a class="skip" href="#principal">Pular para o conteúdo</a>
+  <header class="header">
+    <div class="container nav-wrap">
+      <a class="brand" href="#inicio" aria-label="Wanderson Campos, início">WC<span>.dev</span></a>
+      <nav aria-label="Navegação principal"><a href="#sobre">Sobre</a><a href="#projetos">Projetos</a><a href="#formacao">Formação</a><a href="#contato">Contato</a></nav>
+    </div>
+  </header>
+  <main id="principal">
+    <section id="inicio" class="hero container">
+      <div>
+        <p class="eyebrow"><span class="dot"></span> São Luís, Maranhão · UFMA</p>
+        <p class="hello">Olá, eu sou</p>
+        <h1>Wanderson<br>Campos Soares<span>.</span></h1>
+        <p class="role">Engenharia de Software <span>&amp;</span> Inteligência Artificial</p>
+        <p class="lead">Bacharel em Ciência e Tecnologia e graduando em Engenharia da Computação. Transformo problemas reais em soluções de software, com foco em aprendizado contínuo, qualidade e uso responsável da IA.</p>
+        <div class="actions"><a class="button primary" href="#projetos">Conheça meus projetos <span aria-hidden="true">↘</span></a><a class="button secondary" href="https://github.com/wander3251" target="_blank" rel="noopener noreferrer">GitHub ↗</a></div>
+      </div>
+      <div class="portrait-panel"><div class="portrait-frame"><img src="imagens/perfil.jpg" alt="Wanderson Campos Soares" width="260" height="260"></div><div class="portrait-caption"><span>WANDERSON CAMPOS</span><small>Software · Dados · IA</small></div></div>
+    </section>
+    <section id="sobre" class="section container">
+      <div class="section-head"><p class="eyebrow">01 / Sobre mim</p><h2>Tecnologia com propósito.</h2></div>
+      <div class="about-grid"><div><p>Sou formado em Ciência e Tecnologia pela Universidade Federal do Maranhão (UFMA) e atualmente curso Engenharia da Computação, com conclusão prevista para 2027.</p><p>Minha trajetória inclui monitoria acadêmica de Banco de Dados, desenvolvimento de projetos autorais, sistemas distribuídos e pesquisa aplicada em visão computacional. Também participo do Programa Trilhas, aprimorando minha experiência em desenvolvimento web e colaboração.</p><p>Utilizo a inteligência artificial como ferramenta de produtividade e aprendizado, com análise crítica, validação de resultados e responsabilidade pelas decisões técnicas.</p></div><aside class="panel"><h3>Conhecimentos técnicos</h3><div class="skill-group"><span>Programação</span><div class="tags"><span>Python</span><span>Java</span><span>JavaScript</span></div></div><div class="skill-group"><span>Web e integrações</span><div class="tags"><span>HTML</span><span>CSS</span><span>React</span><span>FastAPI</span><span>REST</span></div></div><div class="skill-group"><span>Dados e ferramentas</span><div class="tags"><span>SQL</span><span>SQLite</span><span>PostgreSQL</span><span>SQLAlchemy</span><span>Git</span><span>Docker</span></div></div><div class="skill-group"><span>IA</span><div class="tags"><span>IA generativa</span><span>Visão computacional</span><span>Aprendizado de máquina</span></div></div></aside></div>
+    </section>
+    <section id="projetos" class="section container">
+      <div class="section-head"><p class="eyebrow">02 / Portfólio</p><h2>Projetos em destaque.</h2><p>Experiências autorais, acadêmicas e colaborativas.</p></div>
+      <div class="project-grid">
+        <article class="project featured"><div class="project-image"><img src="https://raw.githubusercontent.com/wander3251/BetPilot-Releases/main/screenshots/Captura%20de%20tela%202026-12-09%20200218.png" alt="Interface do dashboard BetPilot com valores financeiros ocultos" loading="lazy"></div><div class="project-content"><p class="project-type">PROJETO AUTORAL · SOFTWARE E IA</p><h3>BetPilot</h3><p>Aplicação desktop de organização e controle financeiro no contexto de apostas esportivas, com regras de negócio determinísticas, IA multimodal, persistência local e serviços em nuvem. Código-fonte privado; documentação e histórico de versões públicos.</p><p class="note">Algumas integrações remotas de IA necessitam de manutenção.</p><div class="tags"><span>Python</span><span>FastAPI</span><span>SQLAlchemy</span><span>PostgreSQL</span></div><a class="project-link" href="https://github.com/wander3251/BetPilot-Releases" target="_blank" rel="noopener noreferrer">Documentação e versões ↗</a></div></article>
+        <article class="project"><div class="project-content"><p class="project-type">PROJETO ACADÊMICO · SISTEMAS DISTRIBUÍDOS</p><h3>Reservas da Biblioteca UFMA</h3><p>Sistema colaborativo de reservas de salas de estudo, organizado em serviços independentes. Minha atuação envolveu interfaces de disponibilidade, participantes e reservas, responsividade e implantação em nuvem.</p><div class="tags"><span>React</span><span>Vite</span><span>REST</span><span>GCP</span></div><a class="project-link" href="https://github.com/yasminlimaa/sistema-reserva-salas-biblioteca" target="_blank" rel="noopener noreferrer">Ver repositório ↗</a></div></article>
+        <article class="project"><div class="project-image light"><img src="https://raw.githubusercontent.com/wander3251/sugar-urban-3d-reconstruction/main/images/pipeline.png" alt="Pipeline de reconstrução tridimensional SuGaR" loading="lazy"></div><div class="project-content"><p class="project-type">PROJETO ACADÊMICO · VISÃO COMPUTACIONAL</p><h3>SuGaR — Reconstrução Urbana 3D</h3><p>Reprodução acadêmica da metodologia SuGaR, com dataset próprio de monumentos e objetos urbanos e avaliação quantitativa das reconstruções tridimensionais.</p><div class="tags"><span>Python</span><span>SuGaR</span><span>Visão computacional</span></div><a class="project-link" href="https://github.com/wander3251/sugar-urban-3d-reconstruction" target="_blank" rel="noopener noreferrer">Ver pesquisa ↗</a></div></article>
+        <article class="project"><div class="project-content"><p class="project-type">PROGRAMA TRILHAS · FRONT-END</p><h3>Formulário com Validação</h3><p>Projeto colaborativo de formulário responsivo baseado no Figma, com validações no navegador. Minha contribuição foi a construção da interface, do CSS e da responsividade.</p><div class="tags"><span>HTML</span><span>CSS</span><span>JavaScript</span><span>Git</span></div><div class="project-actions"><a class="project-link" href="https://github.com/wander3251/formulario-validacao" target="_blank" rel="noopener noreferrer">Repositório ↗</a><a class="project-link" href="https://wander3251.github.io/formulario-validacao/" target="_blank" rel="noopener noreferrer">Demonstração ↗</a></div></div></article>
+        <article class="project"><div class="project-content"><p class="project-type">PROGRAMA TRILHAS · FUNDAMENTOS</p><h3>Sistema de Cadastro de Gamers</h3><p>Exercício de lógica de programação e desenvolvimento em JavaScript, executado no terminal.</p><div class="tags"><span>JavaScript</span><span>Lógica de programação</span></div><a class="project-link" href="https://github.com/wander3251/sistema-cadastro-gamers" target="_blank" rel="noopener noreferrer">Ver repositório ↗</a></div></article>
+      </div>
+    </section>
+    <section id="formacao" class="section container"><div class="section-head"><p class="eyebrow">03 / Trajetória</p><h2>Formação e experiência.</h2></div><div class="timeline"><article><p class="period">Em andamento · conclusão prevista em 2027</p><h3>Engenharia da Computação</h3><p>Universidade Federal do Maranhão (UFMA)</p></article><article><p class="period">Concluído</p><h3>Bacharelado em Ciência e Tecnologia</h3><p>Universidade Federal do Maranhão (UFMA)</p></article><article><p class="period">2025–2026</p><h3>Monitoria acadêmica de Banco de Dados</h3><p>Universidade Federal do Maranhão (UFMA)</p></article><article><p class="period">Formação complementar</p><h3>Programa Trilhas</h3><p>Desenvolvimento front-end, atividades práticas e trabalho colaborativo.</p></article></div></section>
+    <section id="contato" class="section container"><div class="contact panel"><p class="eyebrow">04 / Contato</p><h2>Vamos conversar?</h2><p>Conheça meus projetos, minha trajetória e minhas certificações.</p><div class="actions"><a class="button primary" href="mailto:wanderson_soares3251@outlook.com">E-mail</a><a class="button secondary" href="https://www.linkedin.com/in/wandersoncampossoares/" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a><a class="button secondary" href="https://github.com/wander3251" target="_blank" rel="noopener noreferrer">GitHub ↗</a><a class="button secondary" href="https://drive.google.com/drive/folders/1-jO_p8kAjBrhwzfWqB0lQCyQIT3-XR3G?usp=sharing" target="_blank" rel="noopener noreferrer">Certificados ↗</a></div></div></section>
+  </main>
+  <footer class="container footer"><span>© 2026 Wanderson Campos Soares</span><a href="#inicio">Voltar ao topo ↑</a></footer>
 </body>
 </html>
