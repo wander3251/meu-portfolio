@@ -1,35 +1,47 @@
 # Portfólio — Wanderson Campos Soares
 
-Portfólio pessoal desenvolvido originalmente durante o Programa Trilhas e atualizado para apresentar minha formação, experiência acadêmica, conhecimentos técnicos e projetos de Engenharia de Software e Inteligência Artificial.
+Portfólio profissional de Wanderson Campos Soares, bacharel em Ciência e Tecnologia e graduando em Engenharia da Computação pela Universidade Federal do Maranhão (UFMA).
 
-**[Acessar o portfólio online](https://wander3251.github.io/meu-portfolio/)**
+O site reúne projetos autorais, acadêmicos e colaborativos, além de informações sobre formação, experiência, conhecimentos técnicos, certificados e canais de contato.
 
-## Projetos em destaque
+## Tecnologias utilizadas
 
-- [BetPilot](https://github.com/wander3251/BetPilot-Releases) — aplicação desktop autoral, automação e IA multimodal; documentação pública e código-fonte privado.
-- [Reservas da Biblioteca UFMA](https://github.com/yasminlimaa/sistema-reserva-salas-biblioteca) — projeto acadêmico colaborativo de Sistemas Distribuídos.
-- [SuGaR — Reconstrução Urbana 3D](https://github.com/wander3251/sugar-urban-3d-reconstruction) — reprodução acadêmica de uma metodologia de reconstrução 3D.
-- [Formulário com Validação](https://github.com/wander3251/formulario-validacao) — desenvolvimento front-end colaborativo e responsivo.
-- [Sistema de Cadastro de Gamers](https://github.com/wander3251/sistema-cadastro-gamers) — fundamentos de programação em JavaScript.
+- HTML5 semântico
+- CSS3 responsivo
+- JavaScript nativo para redirecionamento das URLs legadas
+- GitHub Pages para hospedagem estática
 
-## Tecnologias
+## Estrutura do projeto
 
-HTML5 semântico, CSS3 (Grid, Flexbox e media queries) e JavaScript puro. O site é estático e não depende de frameworks, backend ou ferramentas de build. As imagens dos projetos são provenientes dos respectivos repositórios públicos.
+```text
+.
+├── imagens/
+│   ├── perfil.jpg
+│   └── projetos/
+│       ├── betpilot-dashboard.png
+│       ├── cadastro-gamers.png
+│       └── sugar-pipeline.png
+├── index.html
+├── sobre.html
+├── projetos.html
+├── style.css
+└── README.md
+```
 
-## Executar localmente
+As rotas `sobre.html` e `projetos.html` são mantidas por compatibilidade e redirecionam para as respectivas seções da página principal.
 
-Clone o repositório e abra `index.html` em um navegador, ou inicie um servidor estático com `python -m http.server 8000` e acesse `http://localhost:8000`.
+## Execução local
 
-## Estrutura
+Não há dependências ou etapa de compilação. Abra `index.html` diretamente no navegador ou utilize uma extensão de servidor estático, como Live Server no VS Code.
 
-- `index.html` — página principal com apresentação, projetos, formação e contato.
-- `style.css` — estilos responsivos, tema escuro e acessibilidade visual.
-- `script.js` — destaque da seção atual na navegação.
-- `sobre.html` e `projetos.html` — redirecionamentos para as seções correspondentes, mantendo endereços anteriores válidos.
-- `imagens/` — recursos locais, incluindo a foto de perfil.
+## GitHub Pages
 
-A publicação utiliza GitHub Pages.
+O portfólio está publicado no GitHub Pages:
 
-## Contato
+[https://wander3251.github.io/meu-portfolio/](https://wander3251.github.io/meu-portfolio/)
 
-[GitHub](https://github.com/wander3251) · [LinkedIn](https://www.linkedin.com/in/wandersoncampossoares/)
+## Links
+
+- [GitHub](https://github.com/wander3251)
+- [LinkedIn](https://www.linkedin.com/in/wandersoncampossoares/)
+- [Certificados](https://drive.google.com/drive/folders/1-jO_p8kAjBrhwzfWqB0lQCyQIT3-XR3G?usp=sharing)
